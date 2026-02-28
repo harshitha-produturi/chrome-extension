@@ -1,0 +1,298 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   AI Personal Data Firewall — Overlay Styles
+   Premium dark-glass design with smooth animations
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ─── Overlay Container ────────────────────────────────────────────── */
+
+.firewall-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-family: 'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.firewall-overlay-visible {
+  opacity: 1;
+}
+
+/* ─── Backdrop ─────────────────────────────────────────────────────── */
+
+.firewall-overlay-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* ─── Card ─────────────────────────────────────────────────────────── */
+
+.firewall-overlay-card {
+  position: relative;
+  width: 480px;
+  max-width: 90vw;
+  max-height: 85vh;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 2px solid;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  animation: firewallSlideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes firewallSlideUp {
+  from {
+    transform: translateY(30px) scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* ─── Header ───────────────────────────────────────────────────────── */
+
+.firewall-overlay-header {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  gap: 12px;
+}
+
+.firewall-overlay-icon {
+  font-size: 32px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.firewall-overlay-title {
+  flex: 1;
+}
+
+.firewall-overlay-title h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1F2937;
+  letter-spacing: -0.01em;
+}
+
+.firewall-overlay-subtitle {
+  font-size: 12px;
+  color: #6B7280;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.firewall-overlay-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #9CA3AF;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.firewall-overlay-close:hover {
+  background: rgba(0, 0, 0, 0.1);
+  color: #374151;
+}
+
+/* ─── Body ─────────────────────────────────────────────────────────── */
+
+.firewall-overlay-body {
+  padding: 16px 20px;
+  overflow-y: auto;
+  max-height: 50vh;
+}
+
+/* ─── Risk Info ────────────────────────────────────────────────────── */
+
+.firewall-risk-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.firewall-risk-badge {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+}
+
+.firewall-risk-score {
+  font-size: 14px;
+  color: #374151;
+}
+
+.firewall-risk-findings {
+  font-size: 13px;
+  color: #6B7280;
+}
+
+/* ─── Findings ─────────────────────────────────────────────────────── */
+
+.firewall-findings {
+  margin-bottom: 16px;
+}
+
+.firewall-findings-title,
+.firewall-redaction-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.firewall-findings-list,
+.firewall-redaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.firewall-finding-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: #F9FAFB;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  font-size: 13px;
+  transition: background 0.15s;
+}
+
+.firewall-finding-item:hover {
+  background: #F3F4F6;
+}
+
+.firewall-finding-type {
+  font-weight: 600;
+  color: #4B5563;
+}
+
+.firewall-finding-value {
+  font-family: 'Courier New', monospace;
+  color: #DC2626;
+  font-size: 12px;
+  background: #FEF2F2;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* ─── Redaction ────────────────────────────────────────────────────── */
+
+.firewall-redaction {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #F0FDF4;
+  border-radius: 10px;
+  border: 1px solid #BBF7D0;
+}
+
+.firewall-redaction-list li {
+  font-size: 12px;
+  padding: 4px 0;
+  color: #374151;
+}
+
+.firewall-original {
+  background: #FEE2E2;
+  color: #DC2626;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.firewall-masked {
+  background: #D1FAE5;
+  color: #059669;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+/* ─── Recommendation ───────────────────────────────────────────────── */
+
+.firewall-recommendation {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 0;
+}
+
+/* ─── Actions ──────────────────────────────────────────────────────── */
+
+.firewall-overlay-actions {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #F9FAFB;
+  border-top: 1px solid #E5E7EB;
+}
+
+.firewall-btn {
+  flex: 1;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  letter-spacing: 0.02em;
+}
+
+.firewall-btn:active {
+  transform: scale(0.97);
+}
+
+.firewall-btn-block {
+  background: linear-gradient(135deg, #EF4444, #DC2626);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.4);
+}
+
+.firewall-btn-block:hover {
+  background: linear-gradient(135deg, #DC2626, #B91C1C);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.5);
+  transform: translateY(-1px);
+}
+
+.firewall-btn-proceed {
+  background: #F3F4F6;
+  color: #374151;
+  border: 1px solid #D1D5DB;
+}
+
+.firewall-btn-proceed:hover {
+  background: #E5E7EB;
+  border-color: #9CA3AF;
+}

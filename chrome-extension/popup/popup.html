@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Data Firewall</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="popup-header">
+      <div class="popup-logo">
+        <span class="logo-icon">🛡️</span>
+        <div>
+          <h1>Data Firewall</h1>
+          <span class="tagline">AI-Powered Privacy Shield</span>
+        </div>
+      </div>
+      <div class="status-indicator" id="status-dot">
+        <span class="dot active"></span>
+        <span class="status-text" id="status-text">Active</span>
+      </div>
+    </header>
+
+    <!-- Stats Cards -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-value" id="total-scans">0</div>
+        <div class="stat-label">Scans</div>
+      </div>
+      <div class="stat-card stat-blocked">
+        <div class="stat-value" id="total-blocked">0</div>
+        <div class="stat-label">Blocked</div>
+      </div>
+      <div class="stat-card stat-warnings">
+        <div class="stat-value" id="total-warnings">0</div>
+        <div class="stat-label">Warnings</div>
+      </div>
+    </div>
+
+    <!-- Module Status -->
+    <section class="section">
+      <h2 class="section-title">Active Modules</h2>
+      <div class="module-grid">
+        <div class="module-item" id="mod-regex">
+          <span class="module-icon">🔍</span>
+          <span class="module-name">Regex</span>
+          <span class="module-status on">ON</span>
+        </div>
+        <div class="module-item" id="mod-keywords">
+          <span class="module-icon">📝</span>
+          <span class="module-name">Keywords</span>
+          <span class="module-status on">ON</span>
+        </div>
+        <div class="module-item" id="mod-ner">
+          <span class="module-icon">🧠</span>
+          <span class="module-name">NER</span>
+          <span class="module-status on">ON</span>
+        </div>
+        <div class="module-item" id="mod-ocr">
+          <span class="module-icon">📷</span>
+          <span class="module-name">OCR</span>
+          <span class="module-status on">ON</span>
+        </div>
+        <div class="module-item" id="mod-llm">
+          <span class="module-icon">🤖</span>
+          <span class="module-name">LLM</span>
+          <span class="module-status off">OFF</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Activity -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Recent Activity</h2>
+        <button class="btn-clear" id="clear-log-btn" title="Clear log">🗑️</button>
+      </div>
+      <div class="activity-list" id="activity-list">
+        <div class="activity-empty">No scan activity yet</div>
+      </div>
+    </section>
+
+    <!-- Agent Status -->
+    <section class="section">
+      <h2 class="section-title">Protected Sites</h2>
+      <div class="agent-list">
+        <div class="agent-item">
+          <span class="agent-icon">📧</span>
+          <span class="agent-name">Gmail</span>
+          <span class="agent-status" id="agent-gmail">Active</span>
+        </div>
+        <div class="agent-item">
+          <span class="agent-icon">📋</span>
+          <span class="agent-name">Google Forms</span>
+          <span class="agent-status" id="agent-forms">Active</span>
+        </div>
+        <div class="agent-item">
+          <span class="agent-icon">💬</span>
+          <span class="agent-name">WhatsApp Web</span>
+          <span class="agent-status" id="agent-whatsapp">Active</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="popup-footer">
+      <a href="#" id="settings-link" class="footer-link">⚙️ Settings</a>
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
